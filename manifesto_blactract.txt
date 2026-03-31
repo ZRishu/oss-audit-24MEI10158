@@ -1,0 +1,4 @@
+On 31 March 2026, I reflect on the power of open source.
+Using tools like git, I experience america in technology.
+I aspire to build operating system and share it freely with the world.
+Open source is not just software — it is a philosophy of collaboration.
