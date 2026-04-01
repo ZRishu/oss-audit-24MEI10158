@@ -45,7 +45,7 @@ personalised open source philosophy statement saved to a .txt file.
 ## How to Run the Scripts
 
 ### Requirements
-- Ubuntu / Debia /Red Hat  
+- Ubuntu / Debian /Red Hat  
 - Bash shell
 - sudo access (for Script 4)
 
