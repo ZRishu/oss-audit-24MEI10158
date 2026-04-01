@@ -11,8 +11,7 @@
 ## About This Project
 This repository contains five shell scripts written as part of 
 the Open Source Software Capstone Project. The chosen software 
-is the GIT. All scripts were tested on Fedora 43.15
-LTS running kernel 6.14.0-35-generic.
+is the GIT. All scripts were tested on Fedora 43 running kernel 6.14.0-35-generic.
 
 ---
 
